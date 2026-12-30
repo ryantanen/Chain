@@ -1,0 +1,796 @@
+[
+  {
+    "id": "snow-service",
+    "start": "snow",
+    "end": "service",
+    "par": 3,
+    "optimalPath": [
+      "snow",
+      "ball",
+      "room",
+      "service"
+    ],
+    "altPathCount": 12
+  },
+  {
+    "id": "hot-bench",
+    "start": "hot",
+    "end": "bench",
+    "par": 3,
+    "optimalPath": [
+      "hot",
+      "dog",
+      "park",
+      "bench"
+    ],
+    "altPathCount": 12
+  },
+  {
+    "id": "ice-walk",
+    "start": "ice",
+    "end": "walk",
+    "par": 3,
+    "optimalPath": [
+      "ice",
+      "bear",
+      "cat",
+      "walk"
+    ],
+    "altPathCount": 12
+  },
+  {
+    "id": "credit-time",
+    "start": "credit",
+    "end": "time",
+    "par": 3,
+    "optimalPath": [
+      "credit",
+      "card",
+      "game",
+      "time"
+    ],
+    "altPathCount": 12
+  },
+  {
+    "id": "red-sign",
+    "start": "red",
+    "end": "sign",
+    "par": 3,
+    "optimalPath": [
+      "red",
+      "bird",
+      "call",
+      "sign"
+    ],
+    "altPathCount": 12
+  },
+  {
+    "id": "front-box",
+    "start": "front",
+    "end": "box",
+    "par": 3,
+    "optimalPath": [
+      "front",
+      "bench",
+      "press",
+      "box"
+    ],
+    "altPathCount": 12
+  },
+  {
+    "id": "golf-jacket",
+    "start": "golf",
+    "end": "jacket",
+    "par": 3,
+    "optimalPath": [
+      "golf",
+      "pro",
+      "life",
+      "jacket"
+    ],
+    "altPathCount": 12
+  },
+  {
+    "id": "sugar-age",
+    "start": "sugar",
+    "end": "age",
+    "par": 3,
+    "optimalPath": [
+      "sugar",
+      "water",
+      "ice",
+      "age"
+    ],
+    "altPathCount": 12
+  },
+  {
+    "id": "all-life",
+    "start": "all",
+    "end": "life",
+    "par": 3,
+    "optimalPath": [
+      "all",
+      "in",
+      "love",
+      "life"
+    ],
+    "altPathCount": 12
+  },
+  {
+    "id": "one-school",
+    "start": "one",
+    "end": "school",
+    "par": 3,
+    "optimalPath": [
+      "one",
+      "drive",
+      "home",
+      "school"
+    ],
+    "altPathCount": 12
+  },
+  {
+    "id": "like-top",
+    "start": "like",
+    "end": "top",
+    "par": 3,
+    "optimalPath": [
+      "like",
+      "crazy",
+      "house",
+      "top"
+    ],
+    "altPathCount": 12
+  },
+  {
+    "id": "out-power",
+    "start": "out",
+    "end": "power",
+    "par": 3,
+    "optimalPath": [
+      "out",
+      "back",
+      "fire",
+      "power"
+    ],
+    "altPathCount": 12
+  },
+  {
+    "id": "time-country",
+    "start": "time",
+    "end": "country",
+    "par": 3,
+    "optimalPath": [
+      "time",
+      "out",
+      "back",
+      "country"
+    ],
+    "altPathCount": 12
+  },
+  {
+    "id": "good-face",
+    "start": "good",
+    "end": "face",
+    "par": 3,
+    "optimalPath": [
+      "good",
+      "deal",
+      "out",
+      "face"
+    ],
+    "altPathCount": 12
+  },
+  {
+    "id": "after-food",
+    "start": "after",
+    "end": "food",
+    "par": 3,
+    "optimalPath": [
+      "after",
+      "world",
+      "cat",
+      "food"
+    ],
+    "altPathCount": 12
+  },
+  {
+    "id": "over-good",
+    "start": "over",
+    "end": "good",
+    "par": 4,
+    "optimalPath": [
+      "over",
+      "call",
+      "in",
+      "common",
+      "good"
+    ],
+    "altPathCount": 12
+  },
+  {
+    "id": "back-love",
+    "start": "back",
+    "end": "love",
+    "par": 3,
+    "optimalPath": [
+      "back",
+      "beat",
+      "in",
+      "love"
+    ],
+    "altPathCount": 12
+  },
+  {
+    "id": "well-school",
+    "start": "well",
+    "end": "school",
+    "par": 3,
+    "optimalPath": [
+      "well",
+      "come",
+      "after",
+      "school"
+    ],
+    "altPathCount": 12
+  },
+  {
+    "id": "way-night",
+    "start": "way",
+    "end": "night",
+    "par": 3,
+    "optimalPath": [
+      "way",
+      "back",
+      "date",
+      "night"
+    ],
+    "altPathCount": 12
+  },
+  {
+    "id": "right-point",
+    "start": "right",
+    "end": "point",
+    "par": 3,
+    "optimalPath": [
+      "right",
+      "bank",
+      "check",
+      "point"
+    ],
+    "altPathCount": 12
+  },
+  {
+    "id": "work-far",
+    "start": "work",
+    "end": "far",
+    "par": 4,
+    "optimalPath": [
+      "work",
+      "day",
+      "fly",
+      "by",
+      "far"
+    ],
+    "altPathCount": 12
+  },
+  {
+    "id": "day-war",
+    "start": "day",
+    "end": "war",
+    "par": 3,
+    "optimalPath": [
+      "day",
+      "dream",
+      "world",
+      "war"
+    ],
+    "altPathCount": 12
+  },
+  {
+    "id": "off-court",
+    "start": "off",
+    "end": "court",
+    "par": 3,
+    "optimalPath": [
+      "off",
+      "beat",
+      "back",
+      "court"
+    ],
+    "altPathCount": 12
+  },
+  {
+    "id": "take-good",
+    "start": "take",
+    "end": "good",
+    "par": 3,
+    "optimalPath": [
+      "take",
+      "in",
+      "common",
+      "good"
+    ],
+    "altPathCount": 7
+  },
+  {
+    "id": "world-off",
+    "start": "world",
+    "end": "off",
+    "par": 3,
+    "optimalPath": [
+      "world",
+      "bank",
+      "check",
+      "off"
+    ],
+    "altPathCount": 12
+  },
+  {
+    "id": "life-game",
+    "start": "life",
+    "end": "game",
+    "par": 3,
+    "optimalPath": [
+      "life",
+      "class",
+      "war",
+      "game"
+    ],
+    "altPathCount": 12
+  },
+  {
+    "id": "down-night",
+    "start": "down",
+    "end": "night",
+    "par": 3,
+    "optimalPath": [
+      "down",
+      "fall",
+      "over",
+      "night"
+    ],
+    "altPathCount": 12
+  },
+  {
+    "id": "man-business",
+    "start": "man",
+    "end": "business",
+    "par": 4,
+    "optimalPath": [
+      "man",
+      "date",
+      "back",
+      "stage",
+      "business"
+    ],
+    "altPathCount": 12
+  },
+  {
+    "id": "love-far",
+    "start": "love",
+    "end": "far",
+    "par": 4,
+    "optimalPath": [
+      "love",
+      "day",
+      "fly",
+      "by",
+      "far"
+    ],
+    "altPathCount": 12
+  },
+  {
+    "id": "home-shit",
+    "start": "home",
+    "end": "shit",
+    "par": 3,
+    "optimalPath": [
+      "home",
+      "guard",
+      "dog",
+      "shit"
+    ],
+    "altPathCount": 12
+  },
+  {
+    "id": "long-court",
+    "start": "long",
+    "end": "court",
+    "par": 3,
+    "optimalPath": [
+      "long",
+      "beach",
+      "front",
+      "court"
+    ],
+    "altPathCount": 12
+  },
+  {
+    "id": "state-all",
+    "start": "state",
+    "end": "all",
+    "par": 4,
+    "optimalPath": [
+      "state",
+      "bank",
+      "check",
+      "in",
+      "all"
+    ],
+    "altPathCount": 12
+  },
+  {
+    "id": "come-day",
+    "start": "come",
+    "end": "day",
+    "par": 3,
+    "optimalPath": [
+      "come",
+      "after",
+      "birth",
+      "day"
+    ],
+    "altPathCount": 12
+  },
+  {
+    "id": "under-come",
+    "start": "under",
+    "end": "come",
+    "par": 3,
+    "optimalPath": [
+      "under",
+      "card",
+      "well",
+      "come"
+    ],
+    "altPathCount": 12
+  },
+  {
+    "id": "game-government",
+    "start": "game",
+    "end": "government",
+    "par": 3,
+    "optimalPath": [
+      "game",
+      "over",
+      "state",
+      "government"
+    ],
+    "altPathCount": 9
+  },
+  {
+    "id": "house-care",
+    "start": "house",
+    "end": "care",
+    "par": 3,
+    "optimalPath": [
+      "house",
+      "broken",
+      "home",
+      "care"
+    ],
+    "altPathCount": 12
+  },
+  {
+    "id": "school-head",
+    "start": "school",
+    "end": "head",
+    "par": 3,
+    "optimalPath": [
+      "school",
+      "bag",
+      "well",
+      "head"
+    ],
+    "altPathCount": 12
+  },
+  {
+    "id": "place-country",
+    "start": "place",
+    "end": "country",
+    "par": 3,
+    "optimalPath": [
+      "place",
+      "kick",
+      "back",
+      "country"
+    ],
+    "altPathCount": 12
+  },
+  {
+    "id": "end-post",
+    "start": "end",
+    "end": "post",
+    "par": 4,
+    "optimalPath": [
+      "end",
+      "point",
+      "system",
+      "command",
+      "post"
+    ],
+    "altPathCount": 12
+  },
+  {
+    "id": "show-death",
+    "start": "show",
+    "end": "death",
+    "par": 4,
+    "optimalPath": [
+      "show",
+      "down",
+      "right",
+      "brain",
+      "death"
+    ],
+    "altPathCount": 12
+  },
+  {
+    "id": "team-well",
+    "start": "team",
+    "end": "well",
+    "par": 3,
+    "optimalPath": [
+      "team",
+      "work",
+      "bag",
+      "well"
+    ],
+    "altPathCount": 12
+  },
+  {
+    "id": "family-love",
+    "start": "family",
+    "end": "love",
+    "par": 4,
+    "optimalPath": [
+      "family",
+      "court",
+      "land",
+      "lady",
+      "love"
+    ],
+    "altPathCount": 12
+  },
+  {
+    "id": "money-show",
+    "start": "money",
+    "end": "show",
+    "par": 3,
+    "optimalPath": [
+      "money",
+      "ball",
+      "game",
+      "show"
+    ],
+    "altPathCount": 12
+  },
+  {
+    "id": "city-god",
+    "start": "city",
+    "end": "god",
+    "par": 4,
+    "optimalPath": [
+      "city",
+      "block",
+      "head",
+      "sea",
+      "god"
+    ],
+    "altPathCount": 12
+  },
+  {
+    "id": "play-white",
+    "start": "play",
+    "end": "white",
+    "par": 3,
+    "optimalPath": [
+      "play",
+      "school",
+      "paper",
+      "white"
+    ],
+    "altPathCount": 12
+  },
+  {
+    "id": "night-country",
+    "start": "night",
+    "end": "country",
+    "par": 3,
+    "optimalPath": [
+      "night",
+      "fall",
+      "back",
+      "country"
+    ],
+    "altPathCount": 12
+  },
+  {
+    "id": "name-news",
+    "start": "name",
+    "end": "news",
+    "par": 4,
+    "optimalPath": [
+      "name",
+      "day",
+      "dream",
+      "world",
+      "news"
+    ],
+    "altPathCount": 12
+  },
+  {
+    "id": "set-body",
+    "start": "set",
+    "end": "body",
+    "par": 3,
+    "optimalPath": [
+      "set",
+      "back",
+      "cross",
+      "body"
+    ],
+    "altPathCount": 12
+  },
+  {
+    "id": "government-over",
+    "start": "government",
+    "end": "over",
+    "par": 4,
+    "optimalPath": [
+      "government",
+      "agent",
+      "bank",
+      "check",
+      "over"
+    ],
+    "altPathCount": 12
+  },
+  {
+    "id": "top-love",
+    "start": "top",
+    "end": "love",
+    "par": 3,
+    "optimalPath": [
+      "top",
+      "dress",
+      "making",
+      "love"
+    ],
+    "altPathCount": 12
+  },
+  {
+    "id": "god-place",
+    "start": "god",
+    "end": "place",
+    "par": 3,
+    "optimalPath": [
+      "god",
+      "child",
+      "birth",
+      "place"
+    ],
+    "altPathCount": 12
+  },
+  {
+    "id": "group-government",
+    "start": "group",
+    "end": "government",
+    "par": 4,
+    "optimalPath": [
+      "group",
+      "think",
+      "over",
+      "state",
+      "government"
+    ],
+    "altPathCount": 10
+  },
+  {
+    "id": "care-music",
+    "start": "care",
+    "end": "music",
+    "par": 4,
+    "optimalPath": [
+      "care",
+      "free",
+      "living",
+      "rock",
+      "music"
+    ],
+    "altPathCount": 12
+  },
+  {
+    "id": "system-run",
+    "start": "system",
+    "end": "run",
+    "par": 3,
+    "optimalPath": [
+      "system",
+      "call",
+      "out",
+      "run"
+    ],
+    "altPathCount": 12
+  },
+  {
+    "id": "business-face",
+    "start": "business",
+    "end": "face",
+    "par": 3,
+    "optimalPath": [
+      "business",
+      "deal",
+      "out",
+      "face"
+    ],
+    "altPathCount": 12
+  },
+  {
+    "id": "case-pay",
+    "start": "case",
+    "end": "pay",
+    "par": 3,
+    "optimalPath": [
+      "case",
+      "work",
+      "over",
+      "pay"
+    ],
+    "altPathCount": 5
+  },
+  {
+    "id": "change-after",
+    "start": "change",
+    "end": "after",
+    "par": 3,
+    "optimalPath": [
+      "change",
+      "over",
+      "come",
+      "after"
+    ],
+    "altPathCount": 12
+  },
+  {
+    "id": "point-love",
+    "start": "point",
+    "end": "love",
+    "par": 3,
+    "optimalPath": [
+      "point",
+      "out",
+      "in",
+      "love"
+    ],
+    "altPathCount": 12
+  },
+  {
+    "id": "full-school",
+    "start": "full",
+    "end": "school",
+    "par": 3,
+    "optimalPath": [
+      "full",
+      "point",
+      "after",
+      "school"
+    ],
+    "altPathCount": 12
+  },
+  {
+    "id": "power-government",
+    "start": "power",
+    "end": "government",
+    "par": 4,
+    "optimalPath": [
+      "power",
+      "ball",
+      "over",
+      "state",
+      "government"
+    ],
+    "altPathCount": 12
+  }
+]
